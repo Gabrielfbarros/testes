@@ -1,0 +1,21 @@
+
+Cite as diferenças e dê exemplos práticos para cada um dos itens abaixo:
+
+- View
+- Table-valued Function
+- Stored Procedure
+- Trigger
+
+View: É como uma consulta salva (uma tabela virtual) que facilita a leitura de dados, mas não aceita parâmetros.
+
+Exemplo prático: Uma view vw_ClientesAtivos que já traz os dados com os JOINs de endereço feitos, pronta para a tela de relatórios não precisar montar a query toda vez.
+
+Table-valued Function: É parecida com a View por também retornar uma tabela, mas a grande diferença é que ela aceita parâmetros.
+
+Exemplo prático: Uma função fn_VendasPorPeriodo(@DataInicio, @DataFim) que retorna a lista de registros filtrados exatamente por aquele intervalo.
+
+Stored Procedure: É onde colocamos a "mão na massa" (regras de negócio). Diferente das opções acima, serve para executar ações complexas (Insert, Update, Delete) e lidar com transações.
+
+Exemplo prático: Uma procedure sp_FinalizarPedido que, de uma só vez, dá baixa no estoque, cria o registro de venda e limpa o carrinho do usuário.
+
+Trigger: É um gatilho que executa automaticamente no banco. Você não chama ele direto no código, ele dispara sozinho reagindo a um evento (como um UPDATE ou INSERT).
